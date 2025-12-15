@@ -15,7 +15,7 @@ return [
             $actor = $serializer->getActor();
             $lockedHtml = '<div class="UpvoteLock"><p>🔒 <strong>Locked content</strong></p><p>Upvote this post to unlock it.</p></div>';
 
-            $lockTagSlug = trim((string) resolve('flarum.settings')->get('darkfoxdeveloper-flarum-ext-vote-to-see.lock_tag_slug', ''));
+            $lockTagSlug = trim((string) resolve('flarum.settings')->get('darkfoxdeveloper-vote-to-see.lock_tag_slug', ''));
             if ($lockTagSlug === '') {
                 return $attributes['contentHtml'] ?? null;
             }
