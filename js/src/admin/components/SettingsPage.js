@@ -9,12 +9,12 @@ export default class SettingsPage extends ExtensionPage {
   oninit(vnode) {
     super.oninit(vnode);
     const settings = app.data.settings || {};
-    this.value = Stream(settings['darkfox-flarum-ext-vote-to-see.lock_tag_slug'] || '');
+    this.value = Stream(settings['darkfoxdeveloper-flarum-ext-vote-to-see.lock_tag_slug'] || '');
   }
 
   onsubmit(e) {
     e.preventDefault();
-    saveSettings({ 'darkfox-flarum-ext-vote-to-see.lock_tag_slug': this.value() }).then(() => window.location.reload());
+    saveSettings({ 'darkfoxdeveloper-flarum-ext-vote-to-see.lock_tag_slug': this.value() }).then(() => window.location.reload());
   }
 
   content() {

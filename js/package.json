@@ -1,6 +1,6 @@
 {
   "private": true,
-  "name": "darkfox-flarum-ext-vote-to-see",
+  "name": "darkfoxdeveloper-flarum-ext-vote-to-see",
   "devDependencies": {
     "flarum-webpack-config": "^2.0.0",
     "webpack": "^5.0.0",
