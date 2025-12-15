@@ -1,6 +1,7 @@
 {
   "name": "darkfoxdeveloper/flarum-ext-vote-to-see",
   "type": "flarum-extension",
+  "license": "MIT",
   "require": {
     "flarum/core": "^1.0"
   },
